@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700&display=swap');
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    background-image: url('https://images.steamusercontent.com/ugc/10508506431267575055/EDCD2A5AD57B70BEA492CD06BD6453515B277F65/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #e8d0ff;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 400;
+    margin-bottom: 60px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #df7aff;
+}
+
+.card, section {
+    background: rgba(10, 0, 20, 0.75);
+    backdrop-filter: blur(4px);
+    border: 1px solid #3d1a5e;
+    border-radius: 8px;
+    animation: fadeIn 0.3s ease forwards;
+}
+
+.btn {
+    font-family: 'Exo 2', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 9px 22px;
+    border-radius: 6px;
+    border: 1px solid #bf00ff;
+    background: rgba(26, 0, 40, 0.85);
+    color: #df7aff;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+    .btn:hover {
+        background: rgba(42, 0, 64, 0.95);
+        box-shadow: 0 0 14px #bf00ff55;
+    }
+
+    .btn:active {
+        transform: scale(0.97);
+    }
+
+        .btn:focus,
+        .btn:active:focus,
+        .btn-link.nav-link:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px #bf00ff33;
+        }
+
+.form-control {
+    font-family: 'Exo 2', sans-serif;
+    font-size: 14px;
+    background: rgba(16, 0, 24, 0.85);
+    border: 1px solid #3d1a5e;
+    border-radius: 6px;
+    color: #e8d0ff;
+    padding: 9px 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+    .form-control:focus {
+        border-color: #bf00ff;
+        box-shadow: 0 0 0 3px #bf00ff22;
+        outline: none;
+        background: rgba(16, 0, 24, 0.9);
+        color: #e8d0ff;
+    }
+
+    .form-control::placeholder,
+    .form-floating > .form-control::placeholder {
+        color: #4a2a6a;
+        text-align: end;
+    }
+
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+.form-floating > label {
+    font-family: 'Exo 2', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #9955bb;
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 3px #bf00ff22;
+    border-color: #bf00ff;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Navbar ── */
+.gamer-nav {
+    font-family: 'Exo 2', sans-serif;
+    background: rgba(10, 0, 20, 0.85);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid #bf00ff55;
+    padding: 0.75rem 0;
+}
+
+    .gamer-nav .navbar-brand {
+        font-family: 'Exo 2', sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #df7aff;
+    }
+
+        .gamer-nav .navbar-brand:hover {
+            color: #ffffff;
+        }
+
+    .gamer-nav .nav-link {
+        font-family: 'Exo 2', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: #b07ad0;
+        padding: 0.5rem 1rem;
+        transition: color 0.2s;
+    }
+
+        .gamer-nav .nav-link:hover,
+        .gamer-nav .nav-link.active {
+            color: #df7aff;
+        }
+
+        .gamer-nav .nav-link.catalogo {
+            border: 1px solid #bf00ff;
+            border-radius: 6px;
+            color: #df7aff;
+            padding: 5px 14px;
+            transition: background 0.2s, box-shadow 0.2s;
+        }
+
+            .gamer-nav .nav-link.catalogo:hover {
+                background: rgba(42, 0, 64, 0.95);
+                box-shadow: 0 0 14px #bf00ff55;
+            }
+
+    .gamer-nav .navbar-toggler {
+        border-color: #bf00ff55;
+    }

@@ -1,0 +1,59 @@
+﻿@model Catalogo.Models.Item
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+
+            <div class="card p-4">
+
+                <h1 class="mb-1">@Model.Titulo</h1>
+
+                <p style="color:#9955bb; font-size:13px; letter-spacing:1px;
+                    text-transform:uppercase; margin-bottom:2rem;">
+                    @Model.Genero
+                </p>
+
+                <div style="border-top:1px solid #3d1a5e; padding-top:1.25rem;">
+
+                    <div class="row mb-3">
+                        <div class="col-6">
+                            <p style="font-size:11px; font-weight:600; letter-spacing:1.5px;
+                                text-transform:uppercase; color:#9955bb; margin-bottom:4px;">
+                                Consola
+                            </p>
+                            <p style="color:#e8d0ff; font-size:15px; margin:0;">
+                                @Model.Consola
+                            </p>
+                        </div>
+                        <div class="col-6">
+                            <p style="font-size:11px; font-weight:600; letter-spacing:1.5px;
+                                text-transform:uppercase; color:#9955bb; margin-bottom:4px;">
+                                Año
+                            </p>
+                            <p style="color:#e8d0ff; font-size:15px; margin:0;">
+                                @Model.Ano
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <p style="font-size:11px; font-weight:600; letter-spacing:1.5px;
+                            text-transform:uppercase; color:#9955bb; margin-bottom:4px;">
+                            Descripción
+                        </p>
+                        <p style="color:#e8d0ff; font-size:15px; line-height:1.7; margin:0;">
+                            @Model.Descripcion
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="border-top:1px solid #3d1a5e; padding-top:1.25rem;">
+                    <a asp-action="Index" class="btn">← Volver al Catálogo</a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
